@@ -1,1 +1,1 @@
-![](https://github.com/P-manBrown/test-backend/wiki/images/EDR.svg)
+![](https://github.com/P-manBrown/test-backend/wiki/images/ERD.svg)
