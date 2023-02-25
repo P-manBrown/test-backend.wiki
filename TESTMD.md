@@ -1,1 +1,1 @@
-[test](https://github.com/P-manBrown/test-backend/wiki/image/スクリーンショット%202023-02-25%2019.17.39.png)
+![](https://github.com/P-manBrown/test-backend/wiki/images/image230225_192710.png)
